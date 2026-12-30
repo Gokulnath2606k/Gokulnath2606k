@@ -121,7 +121,7 @@
 ## 🤝 Connect With Me
 
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/gokulnath-k-b591462a1)
-- 🌐 Portfolio: [Visit My Portfolio]({https://portfolio-gokulnath26-49261.web.app/)
+- 🌐 Portfolio: [Visit My Portfolio](https://portfolio-gokulnath26-49261.web.app/)
 - 💻 GitHub: [Explore My Projects](https://github.com/Gokulnath2606k)
 - 📧 Email: K.gokulnath26@gmail.com
 
