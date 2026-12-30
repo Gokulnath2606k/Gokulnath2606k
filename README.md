@@ -120,10 +120,11 @@
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
-- 🌐 Portfolio: [Visit My Portfolio](YOUR_PORTFOLIO_URL)
-- 💻 GitHub: [Explore My Projects](https://github.com/YOUR_GITHUB_USERNAME)
-- 📧 Email: YOUR_EMAIL
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/gokulnath-k-b591462a1)
+- 🌐 Portfolio: [Visit My Portfolio]({https://portfolio-gokulnath26-49261.web.app/)
+- 💻 GitHub: [Explore My Projects](https://github.com/Gokulnath2606k)
+- 📧 Email: K.gokulnath26@gmail.com
+
 
 ---
 
